@@ -1,0 +1,30 @@
+# Yarn
+.yarn/*
+!.yarn/patches
+!.yarn/releases
+!.yarn/plugins
+!.yarn/sdks
+!.yarn/versions
+yarn-error.log
+.pnp.*
+node_modules/
+
+# Forge artifacts
+out/
+cache/
+
+# Hardhat artifacts
+artifacts/
+cache_hardhat/
+
+# Typechain artifacts
+typechain/
+
+# dotenv config file
+.env
+
+# coverage artifacts
+coverage/
+
+# forge coverage report
+lcov.info

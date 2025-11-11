@@ -1,0 +1,22 @@
+# Yarn
+.yarn/
+
+# Forge artifacts
+out/
+cache/
+
+# Forge libraries
+lib/
+
+# coverage artifacts
+coverage/
+
+# Hardhat artifacts
+artifacts/
+cache_hardhat/
+
+# Typechain artifacts
+typechain/
+
+# hardhat-deploy artifacts
+deployments/
