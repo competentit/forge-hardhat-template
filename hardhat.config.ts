@@ -55,11 +55,6 @@ const config: HardhatUserConfig = {
       accounts,
       tags: ["staging", "testnet"],
       gasPrice: 35_000_000_000,
-      verify: {
-        etherscan: {
-          apiUrl: "https://api-amoy.polygonscan.com",
-        },
-      },
     },
   },
   namedAccounts: {
